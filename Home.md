@@ -2,6 +2,11 @@
 
 ## Test results
 
+Uploaded brians-joy.ino to the promicro. Connected a 100kOhm pot to A3.  Enabled the sketch by grounding A0. It will blink when enabled.  Also, slowed down the sketch for testing it using a `delay()`.
+
+On my Mac, created a [virtualenv](http://www.pythonforbeginners.com/basics/how-to-use-python-virtualenv) and pip installed pygame.  Executed brians_joy_reader.py to read the state of the promicro joystick.
+. 
+
 ### 1. Ranging the x-axis pot from end-to-end:
 
 output from brians-joy.ino (arduino serial monitor):
