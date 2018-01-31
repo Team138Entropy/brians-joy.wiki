@@ -1,7 +1,7 @@
 # Welcome to the brians-joy wiki!
 
 ## Reference
-- https://github.com/MHeironimus/ArduinoJoystickLibrary/blob/master/README.md> 
+- [Joystick Library](https://github.com/MHeironimus/ArduinoJoystickLibrary/blob/master/README.md)
 
 
 
