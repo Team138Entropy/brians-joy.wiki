@@ -2,6 +2,9 @@
 
 ## Reference
 - [Joystick Library](https://github.com/MHeironimus/ArduinoJoystickLibrary/blob/master/README.md)
+- [Arduino as a game controller/joystick](http://www.instructables.com/id/Arduino-LeonardoMicro-as-Game-ControllerJoystick/)
+- [Installing Additional Arduino Libraries](https://www.arduino.cc/en/Guide/Libraries)
+- [Types of Joysticks](http://www.ctielectronics.com/Potentiometer-Hall-Effect-Inductive-Joystick-Background.php)
 
 
 
