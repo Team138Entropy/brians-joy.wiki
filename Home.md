@@ -1,5 +1,10 @@
 # Welcome to the brians-joy wiki!
 
+## Reference
+- https://github.com/MHeironimus/ArduinoJoystickLibrary/blob/master/README.md> 
+
+
+
 ## Test results
 
 Uploaded brians-joy.ino to the promicro. Connected a 100kOhm pot to A3.  Enabled the sketch by grounding A0. It will blink when enabled.  Also, slowed down the sketch for testing it using a `delay()`.
