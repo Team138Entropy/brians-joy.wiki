@@ -1,6 +1,7 @@
 # Welcome to the brians-joy wiki!
 
 ## Reference
+- [Pro Micro Hook Up Guide](https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide)
 - [Joystick Library](https://github.com/MHeironimus/ArduinoJoystickLibrary/blob/master/README.md)
 - [Arduino as a game controller/joystick](http://www.instructables.com/id/Arduino-LeonardoMicro-as-Game-ControllerJoystick/)
 - [Installing Additional Arduino Libraries](https://www.arduino.cc/en/Guide/Libraries)
